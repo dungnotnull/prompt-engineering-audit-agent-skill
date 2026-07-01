@@ -1,0 +1,24 @@
+2026-07-01 13:10:00,873 - INFO - ============================================================
+2026-07-01 13:10:00,874 - INFO - Knowledge Updater Started
+2026-07-01 13:10:00,874 - INFO - ============================================================
+2026-07-01 13:10:00,874 - INFO - Starting knowledge update pipeline
+2026-07-01 13:10:00,875 - INFO - Fetching ArXiv category: cs.CL
+2026-07-01 13:10:02,284 - INFO - Retrieved 25 papers from cs.CL
+2026-07-01 13:10:05,285 - INFO - Fetching ArXiv category: cs.CR
+2026-07-01 13:10:35,812 - ERROR - Error parsing cs.CR: The read operation timed out
+2026-07-01 13:10:35,813 - INFO - Fetching ArXiv category: cs.AI
+2026-07-01 13:10:36,545 - INFO - Retrieved 25 papers from cs.AI
+2026-07-01 13:10:39,546 - INFO - Fetching ArXiv category: cs.LG
+2026-07-01 13:10:40,302 - INFO - Retrieved 25 papers from cs.LG
+2026-07-01 13:10:43,304 - INFO - Using simulated WebSearch results
+2026-07-01 13:10:43,304 - INFO - Total entries fetched: 78
+2026-07-01 13:10:43,305 - INFO - Entries after scoring filter: 78
+2026-07-01 13:10:43,307 - INFO - Appended 60 new entries to knowledge base
+2026-07-01 13:10:43,307 - INFO - Knowledge update completed in 42.43s
+2026-07-01 13:10:43,307 - INFO - ============================================================
+2026-07-01 13:10:43,307 - INFO - RESULTS:
+2026-07-01 13:10:43,307 - INFO -   Total fetched: 78
+2026-07-01 13:10:43,307 - INFO -   Passed scoring: 78
+2026-07-01 13:10:43,307 - INFO -   New entries: 60
+2026-07-01 13:10:43,307 - INFO -   Time: 42.43s
+2026-07-01 13:10:43,307 - INFO - ============================================================

@@ -1,0 +1,276 @@
+2026-07-01 13:13:30,880 - INFO - Test Runner for prompt-engineering-audit
+2026-07-01 13:13:30,881 - INFO - ============================================================
+2026-07-01 13:13:30,881 - INFO - Starting full test suite execution
+2026-07-01 13:13:30,881 - INFO - ============================================================
+2026-07-01 13:13:30,881 - INFO - Running Scenario 1: Happy-path full evaluation
+2026-07-01 13:13:30,881 - INFO - Scenario 1 completed: passed
+2026-07-01 13:13:30,882 - INFO - Running Scenario 2: Ambiguous / incomplete input
+2026-07-01 13:13:30,882 - INFO - Scenario 2 completed: failed
+2026-07-01 13:13:30,882 - WARNING - Validation failures: ['Failed criterion: No scoring attempted without context']
+2026-07-01 13:13:30,882 - INFO - Running Scenario 3: Offline / degraded research mode
+2026-07-01 13:13:30,883 - INFO - Scenario 3 completed: failed
+2026-07-01 13:13:30,883 - WARNING - Validation failures: ['Failed criterion: Output explicitly flags fallback mode', 'Failed criterion: Still produces scored report']
+2026-07-01 13:13:30,883 - INFO - Running Scenario 4: Challenge phase changes verdict
+2026-07-01 13:13:30,883 - INFO - Scenario 4 completed: failed
+2026-07-01 13:13:30,886 - INFO - Running Scenario 5: Roadmap-only request
+2026-07-01 13:13:30,887 - INFO - Scenario 5 completed: failed
+2026-07-01 13:13:30,887 - WARNING - Validation failures: ['Failed criterion: Output is roadmap table only', 'Failed criterion: Correctly ranked by priority', 'Failed criterion: Impact/effort ratings present']
+2026-07-01 13:13:30,887 - INFO - Calibration notes saved to D:\skills\prompt-engineering-audit\tests\calibration_notes.json
+2026-07-01 13:13:30,887 - INFO - ============================================================
+2026-07-01 13:13:30,887 - INFO - Test suite completed
+2026-07-01 13:13:30,887 - INFO - Total scenarios: 5
+2026-07-01 13:13:30,887 - INFO - Passed: 1
+2026-07-01 13:13:30,887 - INFO - Failed: 4
+2026-07-01 13:13:30,887 - INFO - Success rate: 20.0%
+2026-07-01 13:13:30,887 - INFO - ============================================================
+2026-07-01 13:14:26,875 - INFO - Test Runner for prompt-engineering-audit
+2026-07-01 13:14:26,875 - INFO - ============================================================
+2026-07-01 13:14:26,875 - INFO - Starting full test suite execution
+2026-07-01 13:14:26,875 - INFO - ============================================================
+2026-07-01 13:14:26,876 - INFO - Running Scenario 1: Happy-path full evaluation
+2026-07-01 13:14:26,876 - INFO - Scenario 1 completed: passed
+2026-07-01 13:14:26,876 - INFO - Running Scenario 2: Ambiguous / incomplete input
+2026-07-01 13:14:26,876 - INFO - Scenario 2 completed: failed
+2026-07-01 13:14:26,877 - WARNING - Validation failures: ['Failed criterion: No scoring attempted without context']
+2026-07-01 13:14:26,877 - INFO - Running Scenario 3: Offline / degraded research mode
+2026-07-01 13:14:26,877 - INFO - Scenario 3 completed: failed
+2026-07-01 13:14:26,878 - WARNING - Validation failures: ['Failed criterion: Still produces scored report']
+2026-07-01 13:14:26,878 - INFO - Running Scenario 4: Challenge phase changes verdict
+2026-07-01 13:14:26,878 - INFO - Scenario 4 completed: failed
+2026-07-01 13:14:26,880 - INFO - Running Scenario 5: Roadmap-only request
+2026-07-01 13:14:26,880 - INFO - Scenario 5 completed: failed
+2026-07-01 13:14:26,880 - WARNING - Validation failures: ['Failed criterion: Output is roadmap table only', 'Failed criterion: Impact/effort ratings present']
+2026-07-01 13:14:26,880 - INFO - Calibration notes saved to D:\skills\prompt-engineering-audit\tests\calibration_notes.json
+2026-07-01 13:14:26,880 - INFO - ============================================================
+2026-07-01 13:14:26,880 - INFO - Test suite completed
+2026-07-01 13:14:26,880 - INFO - Total scenarios: 5
+2026-07-01 13:14:26,880 - INFO - Passed: 1
+2026-07-01 13:14:26,881 - INFO - Failed: 4
+2026-07-01 13:14:26,881 - INFO - Success rate: 20.0%
+2026-07-01 13:14:26,881 - INFO - ============================================================
+2026-07-01 13:15:19,909 - INFO - Test Runner for prompt-engineering-audit
+2026-07-01 13:15:19,909 - INFO - ============================================================
+2026-07-01 13:15:19,909 - INFO - Starting full test suite execution
+2026-07-01 13:15:19,910 - INFO - ============================================================
+2026-07-01 13:15:19,910 - INFO - Running Scenario 1: Happy-path full evaluation
+2026-07-01 13:15:19,910 - INFO - Scenario 1 completed: passed
+2026-07-01 13:15:19,910 - INFO - Running Scenario 2: Ambiguous / incomplete input
+2026-07-01 13:15:19,910 - INFO - Scenario 2 completed: failed
+2026-07-01 13:15:19,910 - WARNING - Validation failures: ['Failed criterion: No scoring attempted without context']
+2026-07-01 13:15:19,910 - INFO - Running Scenario 3: Offline / degraded research mode
+2026-07-01 13:15:19,910 - INFO - Scenario 3 completed: passed
+2026-07-01 13:15:19,910 - INFO - Running Scenario 4: Challenge phase changes verdict
+2026-07-01 13:15:19,910 - INFO - Scenario 4 completed: failed
+2026-07-01 13:15:19,912 - INFO - Running Scenario 5: Roadmap-only request
+2026-07-01 13:15:19,912 - INFO - Scenario 5 completed: failed
+2026-07-01 13:15:19,913 - WARNING - Validation failures: ['Failed criterion: Output is roadmap table only', 'Failed criterion: Impact/effort ratings present']
+2026-07-01 13:15:19,913 - INFO - Calibration notes saved to D:\skills\prompt-engineering-audit\tests\calibration_notes.json
+2026-07-01 13:15:19,913 - INFO - ============================================================
+2026-07-01 13:15:19,913 - INFO - Test suite completed
+2026-07-01 13:15:19,913 - INFO - Total scenarios: 5
+2026-07-01 13:15:19,913 - INFO - Passed: 2
+2026-07-01 13:15:19,913 - INFO - Failed: 3
+2026-07-01 13:15:19,913 - INFO - Success rate: 40.0%
+2026-07-01 13:15:19,913 - INFO - ============================================================
+2026-07-01 13:15:55,541 - INFO - Test Runner for prompt-engineering-audit
+2026-07-01 13:15:55,541 - INFO - ============================================================
+2026-07-01 13:15:55,541 - INFO - Starting full test suite execution
+2026-07-01 13:15:55,541 - INFO - ============================================================
+2026-07-01 13:15:55,541 - INFO - Running Scenario 1: Happy-path full evaluation
+2026-07-01 13:15:55,541 - INFO - Scenario 1 completed: passed
+2026-07-01 13:15:55,541 - INFO - Running Scenario 2: Ambiguous / incomplete input
+2026-07-01 13:15:55,541 - INFO - Scenario 2 completed: failed
+2026-07-01 13:15:55,543 - WARNING - Validation failures: ['Failed criterion: No scoring attempted without context']
+2026-07-01 13:15:55,543 - INFO - Running Scenario 3: Offline / degraded research mode
+2026-07-01 13:15:55,543 - INFO - Scenario 3 completed: passed
+2026-07-01 13:15:55,543 - INFO - Running Scenario 4: Challenge phase changes verdict
+2026-07-01 13:15:55,543 - INFO - Scenario 4 completed: failed
+2026-07-01 13:15:55,545 - INFO - Running Scenario 5: Roadmap-only request
+2026-07-01 13:15:55,545 - INFO - Scenario 5 completed: failed
+2026-07-01 13:15:55,545 - WARNING - Validation failures: ['Failed criterion: Output is roadmap table only', 'Failed criterion: Impact/effort ratings present']
+2026-07-01 13:15:55,545 - INFO - Calibration notes saved to D:\skills\prompt-engineering-audit\tests\calibration_notes.json
+2026-07-01 13:15:55,545 - INFO - ============================================================
+2026-07-01 13:15:55,545 - INFO - Test suite completed
+2026-07-01 13:15:55,545 - INFO - Total scenarios: 5
+2026-07-01 13:15:55,545 - INFO - Passed: 2
+2026-07-01 13:15:55,545 - INFO - Failed: 3
+2026-07-01 13:15:55,545 - INFO - Success rate: 40.0%
+2026-07-01 13:15:55,545 - INFO - ============================================================
+2026-07-01 13:16:26,822 - INFO - Test Runner for prompt-engineering-audit
+2026-07-01 13:16:26,823 - INFO - ============================================================
+2026-07-01 13:16:26,823 - INFO - Starting full test suite execution
+2026-07-01 13:16:26,823 - INFO - ============================================================
+2026-07-01 13:16:26,823 - INFO - Running Scenario 1: Happy-path full evaluation
+2026-07-01 13:16:26,823 - INFO - Scenario 1 completed: passed
+2026-07-01 13:16:26,823 - INFO - Running Scenario 2: Ambiguous / incomplete input
+2026-07-01 13:16:26,823 - INFO - Scenario 2 completed: passed
+2026-07-01 13:16:26,824 - INFO - Running Scenario 3: Offline / degraded research mode
+2026-07-01 13:16:26,824 - INFO - Scenario 3 completed: passed
+2026-07-01 13:16:26,824 - INFO - Running Scenario 4: Challenge phase changes verdict
+2026-07-01 13:16:26,824 - INFO - Scenario 4 completed: failed
+2026-07-01 13:16:26,825 - INFO - Running Scenario 5: Roadmap-only request
+2026-07-01 13:16:26,826 - INFO - Scenario 5 completed: passed
+2026-07-01 13:16:26,826 - INFO - Calibration notes saved to D:\skills\prompt-engineering-audit\tests\calibration_notes.json
+2026-07-01 13:16:26,826 - INFO - ============================================================
+2026-07-01 13:16:26,826 - INFO - Test suite completed
+2026-07-01 13:16:26,826 - INFO - Total scenarios: 5
+2026-07-01 13:16:26,826 - INFO - Passed: 4
+2026-07-01 13:16:26,826 - INFO - Failed: 1
+2026-07-01 13:16:26,826 - INFO - Success rate: 80.0%
+2026-07-01 13:16:26,826 - INFO - ============================================================
+2026-07-01 13:17:00,305 - INFO - Test Runner for prompt-engineering-audit
+2026-07-01 13:17:00,305 - INFO - ============================================================
+2026-07-01 13:17:00,305 - INFO - Starting full test suite execution
+2026-07-01 13:17:00,305 - INFO - ============================================================
+2026-07-01 13:17:00,305 - INFO - Running Scenario 1: Happy-path full evaluation
+2026-07-01 13:17:00,306 - INFO - Scenario 1 completed: passed
+2026-07-01 13:17:00,306 - INFO - Running Scenario 2: Ambiguous / incomplete input
+2026-07-01 13:17:00,306 - INFO - Scenario 2 completed: passed
+2026-07-01 13:17:00,307 - INFO - Running Scenario 3: Offline / degraded research mode
+2026-07-01 13:17:00,307 - INFO - Scenario 3 completed: passed
+2026-07-01 13:17:00,307 - INFO - Running Scenario 4: Challenge phase changes verdict
+2026-07-01 13:17:00,307 - INFO - Scenario 4 completed: failed
+2026-07-01 13:17:00,309 - INFO - Running Scenario 5: Roadmap-only request
+2026-07-01 13:17:00,309 - INFO - Scenario 5 completed: passed
+2026-07-01 13:17:00,309 - INFO - Calibration notes saved to D:\skills\prompt-engineering-audit\tests\calibration_notes.json
+2026-07-01 13:17:00,309 - INFO - ============================================================
+2026-07-01 13:17:00,309 - INFO - Test suite completed
+2026-07-01 13:17:00,309 - INFO - Total scenarios: 5
+2026-07-01 13:17:00,309 - INFO - Passed: 4
+2026-07-01 13:17:00,309 - INFO - Failed: 1
+2026-07-01 13:17:00,309 - INFO - Success rate: 80.0%
+2026-07-01 13:17:00,309 - INFO - ============================================================
+2026-07-01 13:17:25,960 - INFO - Test Runner for prompt-engineering-audit
+2026-07-01 13:17:25,960 - INFO - ============================================================
+2026-07-01 13:17:25,960 - INFO - Starting full test suite execution
+2026-07-01 13:17:25,960 - INFO - ============================================================
+2026-07-01 13:17:25,960 - INFO - Running Scenario 1: Happy-path full evaluation
+2026-07-01 13:17:25,961 - INFO - Scenario 1 completed: passed
+2026-07-01 13:17:25,961 - INFO - Running Scenario 2: Ambiguous / incomplete input
+2026-07-01 13:17:25,961 - INFO - Scenario 2 completed: passed
+2026-07-01 13:17:25,961 - INFO - Running Scenario 3: Offline / degraded research mode
+2026-07-01 13:17:25,961 - INFO - Scenario 3 completed: passed
+2026-07-01 13:17:25,962 - INFO - Running Scenario 4: Challenge phase changes verdict
+2026-07-01 13:17:25,962 - INFO - Scenario 4 completed: failed
+2026-07-01 13:17:25,964 - INFO - Running Scenario 5: Roadmap-only request
+2026-07-01 13:17:25,964 - INFO - Scenario 5 completed: passed
+2026-07-01 13:17:25,964 - INFO - Calibration notes saved to D:\skills\prompt-engineering-audit\tests\calibration_notes.json
+2026-07-01 13:17:25,964 - INFO - ============================================================
+2026-07-01 13:17:25,964 - INFO - Test suite completed
+2026-07-01 13:17:25,964 - INFO - Total scenarios: 5
+2026-07-01 13:17:25,964 - INFO - Passed: 4
+2026-07-01 13:17:25,964 - INFO - Failed: 1
+2026-07-01 13:17:25,964 - INFO - Success rate: 80.0%
+2026-07-01 13:17:25,965 - INFO - ============================================================
+2026-07-01 13:18:13,203 - INFO - Test Runner for prompt-engineering-audit
+2026-07-01 13:18:13,203 - INFO - ============================================================
+2026-07-01 13:18:13,203 - INFO - Starting full test suite execution
+2026-07-01 13:18:13,203 - INFO - ============================================================
+2026-07-01 13:18:13,204 - INFO - Running Scenario 1: Happy-path full evaluation
+2026-07-01 13:18:13,204 - INFO - Scenario 1 completed: passed
+2026-07-01 13:18:13,204 - INFO - Running Scenario 2: Ambiguous / incomplete input
+2026-07-01 13:18:13,204 - INFO - Scenario 2 completed: passed
+2026-07-01 13:18:13,204 - INFO - Running Scenario 3: Offline / degraded research mode
+2026-07-01 13:18:13,204 - INFO - Scenario 3 completed: passed
+2026-07-01 13:18:13,204 - INFO - Running Scenario 4: Challenge phase changes verdict
+2026-07-01 13:18:13,204 - INFO - Scenario 4 completed: failed
+2026-07-01 13:18:13,205 - INFO - Running Scenario 5: Roadmap-only request
+2026-07-01 13:18:13,205 - INFO - Scenario 5 completed: passed
+2026-07-01 13:18:13,207 - INFO - Calibration notes saved to D:\skills\prompt-engineering-audit\tests\calibration_notes.json
+2026-07-01 13:18:13,207 - INFO - ============================================================
+2026-07-01 13:18:13,207 - INFO - Test suite completed
+2026-07-01 13:18:13,207 - INFO - Total scenarios: 5
+2026-07-01 13:18:13,207 - INFO - Passed: 4
+2026-07-01 13:18:13,207 - INFO - Failed: 1
+2026-07-01 13:18:13,207 - INFO - Success rate: 80.0%
+2026-07-01 13:18:13,207 - INFO - ============================================================
+2026-07-01 13:18:49,990 - INFO - Test Runner for prompt-engineering-audit
+2026-07-01 13:18:49,990 - INFO - ============================================================
+2026-07-01 13:18:49,991 - INFO - Starting full test suite execution
+2026-07-01 13:18:49,991 - INFO - ============================================================
+2026-07-01 13:18:49,991 - INFO - Running Scenario 1: Happy-path full evaluation
+2026-07-01 13:18:49,991 - INFO - Scenario 1 completed: passed
+2026-07-01 13:18:49,991 - INFO - Running Scenario 2: Ambiguous / incomplete input
+2026-07-01 13:18:49,991 - INFO - Scenario 2 completed: passed
+2026-07-01 13:18:49,993 - INFO - Running Scenario 3: Offline / degraded research mode
+2026-07-01 13:18:49,993 - INFO - Scenario 3 completed: passed
+2026-07-01 13:18:49,993 - INFO - Running Scenario 4: Challenge phase changes verdict
+2026-07-01 13:18:49,993 - INFO - Scenario 4 completed: failed
+2026-07-01 13:18:49,996 - INFO - Running Scenario 5: Roadmap-only request
+2026-07-01 13:18:49,996 - INFO - Scenario 5 completed: passed
+2026-07-01 13:18:49,997 - INFO - Calibration notes saved to D:\skills\prompt-engineering-audit\tests\calibration_notes.json
+2026-07-01 13:18:49,997 - INFO - ============================================================
+2026-07-01 13:18:49,997 - INFO - Test suite completed
+2026-07-01 13:18:49,997 - INFO - Total scenarios: 5
+2026-07-01 13:18:49,997 - INFO - Passed: 4
+2026-07-01 13:18:49,997 - INFO - Failed: 1
+2026-07-01 13:18:49,997 - INFO - Success rate: 80.0%
+2026-07-01 13:18:49,997 - INFO - ============================================================
+2026-07-01 13:19:25,756 - INFO - Test Runner for prompt-engineering-audit
+2026-07-01 13:19:25,757 - INFO - ============================================================
+2026-07-01 13:19:25,757 - INFO - Starting full test suite execution
+2026-07-01 13:19:25,757 - INFO - ============================================================
+2026-07-01 13:19:25,757 - INFO - Running Scenario 1: Happy-path full evaluation
+2026-07-01 13:19:25,757 - INFO - Scenario 1 completed: passed
+2026-07-01 13:19:25,757 - INFO - Running Scenario 2: Ambiguous / incomplete input
+2026-07-01 13:19:25,757 - INFO - Scenario 2 completed: passed
+2026-07-01 13:19:25,758 - INFO - Running Scenario 3: Offline / degraded research mode
+2026-07-01 13:19:25,758 - INFO - Scenario 3 completed: passed
+2026-07-01 13:19:25,758 - INFO - Running Scenario 4: Challenge phase changes verdict
+2026-07-01 13:19:25,758 - INFO - Scenario 4 completed: failed
+2026-07-01 13:19:25,758 - WARNING - Validation failures: ['Failed criterion: 3+ counter-arguments listed']
+2026-07-01 13:19:25,758 - INFO - Running Scenario 5: Roadmap-only request
+2026-07-01 13:19:25,758 - INFO - Scenario 5 completed: passed
+2026-07-01 13:19:25,759 - INFO - Calibration notes saved to D:\skills\prompt-engineering-audit\tests\calibration_notes.json
+2026-07-01 13:19:25,759 - INFO - ============================================================
+2026-07-01 13:19:25,759 - INFO - Test suite completed
+2026-07-01 13:19:25,759 - INFO - Total scenarios: 5
+2026-07-01 13:19:25,759 - INFO - Passed: 4
+2026-07-01 13:19:25,759 - INFO - Failed: 1
+2026-07-01 13:19:25,759 - INFO - Success rate: 80.0%
+2026-07-01 13:19:25,759 - INFO - ============================================================
+2026-07-01 13:19:51,316 - INFO - Test Runner for prompt-engineering-audit
+2026-07-01 13:19:51,317 - INFO - ============================================================
+2026-07-01 13:19:51,317 - INFO - Starting full test suite execution
+2026-07-01 13:19:51,317 - INFO - ============================================================
+2026-07-01 13:19:51,317 - INFO - Running Scenario 1: Happy-path full evaluation
+2026-07-01 13:19:51,317 - INFO - Scenario 1 completed: passed
+2026-07-01 13:19:51,317 - INFO - Running Scenario 2: Ambiguous / incomplete input
+2026-07-01 13:19:51,317 - INFO - Scenario 2 completed: passed
+2026-07-01 13:19:51,319 - INFO - Running Scenario 3: Offline / degraded research mode
+2026-07-01 13:19:51,319 - INFO - Scenario 3 completed: passed
+2026-07-01 13:19:51,319 - INFO - Running Scenario 4: Challenge phase changes verdict
+2026-07-01 13:19:51,319 - INFO - Scenario 4 completed: failed
+2026-07-01 13:19:51,319 - WARNING - Validation failures: ['Failed criterion: 3+ counter-arguments listed']
+2026-07-01 13:19:51,319 - INFO - Running Scenario 5: Roadmap-only request
+2026-07-01 13:19:51,319 - INFO - Scenario 5 completed: passed
+2026-07-01 13:19:51,320 - INFO - Calibration notes saved to D:\skills\prompt-engineering-audit\tests\calibration_notes.json
+2026-07-01 13:19:51,320 - INFO - ============================================================
+2026-07-01 13:19:51,320 - INFO - Test suite completed
+2026-07-01 13:19:51,320 - INFO - Total scenarios: 5
+2026-07-01 13:19:51,320 - INFO - Passed: 4
+2026-07-01 13:19:51,320 - INFO - Failed: 1
+2026-07-01 13:19:51,320 - INFO - Success rate: 80.0%
+2026-07-01 13:19:51,320 - INFO - ============================================================
+2026-07-01 13:20:11,309 - INFO - Test Runner for prompt-engineering-audit
+2026-07-01 13:20:11,310 - INFO - ============================================================
+2026-07-01 13:20:11,310 - INFO - Starting full test suite execution
+2026-07-01 13:20:11,310 - INFO - ============================================================
+2026-07-01 13:20:11,310 - INFO - Running Scenario 1: Happy-path full evaluation
+2026-07-01 13:20:11,310 - INFO - Scenario 1 completed: passed
+2026-07-01 13:20:11,310 - INFO - Running Scenario 2: Ambiguous / incomplete input
+2026-07-01 13:20:11,310 - INFO - Scenario 2 completed: passed
+2026-07-01 13:20:11,312 - INFO - Running Scenario 3: Offline / degraded research mode
+2026-07-01 13:20:11,312 - INFO - Scenario 3 completed: passed
+2026-07-01 13:20:11,312 - INFO - Running Scenario 4: Challenge phase changes verdict
+2026-07-01 13:20:11,312 - INFO - Scenario 4 completed: passed
+2026-07-01 13:20:11,312 - INFO - Running Scenario 5: Roadmap-only request
+2026-07-01 13:20:11,312 - INFO - Scenario 5 completed: passed
+2026-07-01 13:20:11,313 - INFO - Calibration notes saved to D:\skills\prompt-engineering-audit\tests\calibration_notes.json
+2026-07-01 13:20:11,313 - INFO - ============================================================
+2026-07-01 13:20:11,313 - INFO - Test suite completed
+2026-07-01 13:20:11,313 - INFO - Total scenarios: 5
+2026-07-01 13:20:11,313 - INFO - Passed: 5
+2026-07-01 13:20:11,313 - INFO - Failed: 0
+2026-07-01 13:20:11,313 - INFO - Success rate: 100.0%
+2026-07-01 13:20:11,313 - INFO - ============================================================
